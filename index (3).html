@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lingo 3 – Tự học nói tiếng Anh, Trung, Tây Ban Nha</title>
+<meta name="description" content="Bộ tự học tiếng Anh, Trung, Tây Ban Nha để nói được với người bản xứ. Lộ trình rõ ràng từng level, có người để hỏi. 299.000đ mỗi bộ.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lingo 3 – Tự học nói tiếng Anh, Trung, Tây Ban Nha">
+<meta property="og:description" content="Học đúng thứ để nói được. Lộ trình rõ ràng từng level, có người để hỏi. 299.000đ mỗi bộ.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💬%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F6F1;--ink:#13292B;--muted:#4A5E5F;--teal:#1D6B66;--sun:#F2B33D;--line:#D6DDD5;--soft:#E6EDE6;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.75 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.big,.flag,.ctitle,.cquote,.num.n{font-feature-settings:"lnum" 1;font-variant-numeric:lining-nums}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-family:"Playfair Display",Georgia,"DM Sans",serif;font-weight:900;font-size:clamp(1.6rem,4.6vw,2.4rem)}
+h2 em{font-style:italic;font-weight:700;color:var(--teal)}
+h3{font-family:"DM Sans",system-ui,sans-serif;font-size:1.25rem;font-weight:700;line-height:1.3}
+p{margin:0 0 1em}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+.narrow{max-width:680px}
+section{padding:64px 0}
+.alt{background:var(--soft)}
+.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:10px;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{background:#175753}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.lead{font-size:1.15rem;color:var(--muted)}
+.kicker{font:500 .78rem/1.4 "Roboto Mono",ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin:0 0 14px}
+.about .kicker{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.about .kicker::before{content:"";width:48px;height:1px;background:currentColor;flex:none}
+.about p{font-size:1.1rem;line-height:1.85;margin:0 0 1.4em}
+.about p.bold{font-weight:600;color:#14504C}
+.about a.ig{display:inline-block;font:600 1rem/1.4 "DM Sans",system-ui,sans-serif;color:#14504C;text-decoration:none;border-bottom:2px solid #14504C;padding-bottom:4px;letter-spacing:.02em}
+
+/* top bar */
+.topbar{border-top:4px solid #3a3a36;border-bottom:1px solid var(--line);padding:14px 0}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.topbar a{font:600 1.05rem/1 "DM Sans",system-ui,sans-serif;color:#14504C;text-decoration:none;letter-spacing:.01em}
+.topbar a.btn{font:600 .95rem/1 "DM Sans",system-ui,sans-serif;color:#fff;letter-spacing:0;padding:12px 20px}
+
+/* hero */
+.hero{padding:64px 0 88px}
+.hero .lead{max-width:34em}
+.hero-grid{display:grid;gap:40px;align-items:center}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.2fr .8fr}}
+.brand{display:flex;align-items:center;gap:14px;font:500 .78rem/1.4 "Roboto Mono",ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin:0 0 24px}
+.brand::before{content:"";width:48px;height:1px;background:currentColor;flex:none}
+.flags{display:inline-flex;gap:6px;margin-left:4px}
+.fl{position:relative;display:inline-block;width:26px;height:17px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18);overflow:hidden}
+.fl svg{display:block}
+.fl.us{background:repeating-linear-gradient(#B22234 0 7.69%,#fff 7.69% 15.38%)}
+.fl.us::before{content:"";position:absolute;left:0;top:0;width:55%;height:54%;background:#3C3B6E}
+.fl.mx{background:linear-gradient(90deg,#006847 33.3%,#fff 33.3% 66.6%,#CE1126 66.6%)}
+.fl.mx::before{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#8C6B2F}
+h1.hl{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:900;line-height:1.1;letter-spacing:-.015em;font-size:clamp(2.2rem,7vw,3.5rem);margin-bottom:.45em}
+.hl em{display:block;font-style:italic;font-weight:700;color:var(--teal)}
+.hl .soft{display:block;font-style:italic;font-weight:400;color:#76827F;font-size:.8em;margin-top:.2em}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:32px}
+.cta small{font-style:italic;color:var(--muted)}
+
+/* cover */
+.stack{transform:rotate(-2deg);position:relative;width:calc(100% - 52px);max-width:340px;aspect-ratio:5/6.3;margin:0 0 52px 52px;justify-self:center}
+.sheet{position:absolute;inset:0}
+.s3{background:#0F6B47;transform:translate(-52px,52px)}
+.s2{background:#B3261E;transform:translate(-26px,26px)}
+.s1{background:#22305C;color:#F4EFE6;padding:9%;box-shadow:0 30px 60px -22px rgba(19,41,43,.55)}
+.s1 .mono{font:500 .78rem/1.4 "DM Sans",system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#8E9AC2}
+.s1 .top{position:absolute;left:9%;top:7%}
+.ctitle{position:absolute;left:9%;right:9%;top:34%;font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:clamp(2.4rem,9vw,3.4rem);line-height:1}
+.ctitle em{font-style:italic;font-weight:700;color:#E8C9A6}
+.rule{position:absolute;left:9%;top:50%;width:90px;height:3px;background:linear-gradient(90deg,#0F6B47 33%,#F4EFE6 33% 66%,#B3261E 66%)}
+.cquote{position:absolute;left:9%;right:9%;top:55%;margin:0;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:.98rem;line-height:1.55;color:#D5DAEA}
+
+/* cards */
+.rows{margin-top:28px;border-top:1px solid var(--line)}
+.row{display:grid;gap:8px 40px;padding:24px 0;border-bottom:1px solid var(--line)}
+@media(min-width:760px){.row{grid-template-columns:230px 1fr;align-items:start}}
+.lab{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.num{font:700 1.15rem/1.3 "DM Sans",system-ui,sans-serif;color:var(--teal)}
+.num.n{font:700 2.6rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:-.03em}
+.row h3{font-family:"DM Sans",system-ui,sans-serif;font-weight:700;font-size:1.35rem;line-height:1.3;margin:0 0 .35em}
+.row p{color:var(--muted);margin:0;font-size:1.05rem}
+.tl{font:500 .72rem/1 "Roboto Mono",ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);background:var(--white);border:1px solid var(--line);padding:8px 12px;border-radius:6px}
+.big{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:clamp(1.3rem,3.6vw,1.8rem);line-height:1.3;margin:36px 0 0}
+.mark{background:linear-gradient(transparent 60%,var(--sun) 60%)}
+.perks{display:grid;gap:12px 40px;margin:28px 0 0;padding:0;list-style:none}
+@media(min-width:760px){.perks{grid-template-columns:1fr 1fr}}
+.perks li{position:relative;padding-left:30px;color:var(--muted)}
+.perks li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:700}
+.perks b{color:var(--ink);font-weight:700}
+
+.for{border-top:1px solid var(--line)}
+.fit{list-style:none;margin:28px 0 0;padding:0}
+.fit li{position:relative;padding:20px 0 20px 44px;border-bottom:1px solid var(--line);font-size:1.1rem;line-height:1.55}
+.fit li::before{content:"→";position:absolute;left:0;top:19px;color:var(--teal);font-weight:700;font-size:1.2rem}
+
+/* products */
+.prods{display:grid;gap:18px;margin-top:28px}
+@media(min-width:860px){.prods{grid-template-columns:repeat(3,1fr)}}
+.prod{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+.flag{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:2.2rem;line-height:1;margin-bottom:10px}
+.prod h3{min-height:2.6em}
+.prod ul{padding-left:20px;margin:0 0 20px;color:var(--muted)}
+.price{font-family:"DM Sans",system-ui,sans-serif;font-weight:700;letter-spacing:-.01em;font-size:1.85rem;margin:auto 0 14px}
+.price small{font-family:"DM Sans",sans-serif;font-size:.9rem;font-weight:400;color:var(--muted)}
+.prod .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;text-align:center}
+.box{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px}
+.sample{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.sample[hidden]{display:none}
+.sample h3,.sample p{margin:0}
+
+/* buy */
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.pick label{cursor:pointer}
+.pick input{position:absolute;opacity:0}
+.pick span{display:inline-block;padding:10px 18px;border:2px solid var(--line);border-radius:999px;background:var(--white);font-weight:500}
+.pick input:checked+span{border-color:var(--teal);background:var(--teal);color:#fff}
+.pick input:focus-visible+span{outline:3px solid var(--sun);outline-offset:2px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.steps li{counter-increment:s;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 64px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--sun);color:var(--ink);font-weight:600;display:grid;place-items:center}
+.bank{background:var(--ink);color:#fff;border-radius:14px;padding:22px;margin:20px 0}
+.bank dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+.bank dt{color:#B9C9C6}
+.bank dd{margin:0;font-weight:500;word-break:break-word}
+.copy{margin-top:16px;background:var(--sun);color:var(--ink);padding:10px 18px}
+.copy:hover{background:#e2a42f}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;color:var(--muted)}
+
+.promo{background:var(--ink);color:#fff;text-align:center;padding:11px 0;font-size:.95rem;line-height:1.5}
+.promo[hidden],.note[hidden]{display:none}
+.promo b{color:var(--sun);font-variant-numeric:tabular-nums}
+.note{margin:18px 0 0;font-weight:600;color:var(--ink)}
+.note::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#B3261E;margin-right:10px}
+.final{text-align:center}
+.final .btn{margin-top:12px}
+footer{padding:36px 0;text-align:center;color:var(--muted);font-size:.95rem}
+footer p{margin:0 0 .3em}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap bar"><a data-cfg-href="ig" href="#">@aliciabui0102</a><a class="btn" href="#bo">Mua ngay</a></div></div>
+
+<div class="promo" id="promo" hidden><div class="wrap"><strong>Giá ưu đãi ra mắt 299.000đ</strong><span id="after"></span> · Còn lại <b id="cd"></b></div></div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="brand">Lingo 3 <span class="flags" aria-hidden="true"><i class="fl us"></i><i class="fl cn"><svg viewBox="0 0 30 20" width="100%" height="100%" preserveAspectRatio="none"><rect width="30" height="20" fill="#DE2910"/><polygon points="5.00,2.00 5.67,4.07 7.85,4.07 6.09,5.35 6.76,7.43 5.00,6.15 3.24,7.43 3.91,5.35 2.15,4.07 4.33,4.07" fill="#FFDE00"/><polygon points="9.14,2.51 9.62,1.97 9.25,1.34 9.91,1.63 10.39,1.08 10.33,1.80 11.00,2.09 10.29,2.25 10.22,2.97 9.85,2.35" fill="#FFDE00"/><polygon points="11.01,4.14 11.66,3.82 11.56,3.10 12.07,3.62 12.72,3.30 12.38,3.95 12.88,4.47 12.17,4.34 11.83,4.99 11.73,4.27" fill="#FFDE00"/><polygon points="11.04,6.73 11.76,6.70 11.96,6.00 12.21,6.68 12.94,6.66 12.37,7.10 12.62,7.79 12.01,7.38 11.44,7.83 11.64,7.13" fill="#FFDE00"/><polygon points="9.22,8.38 9.90,8.63 10.35,8.06 10.32,8.79 11.00,9.05 10.30,9.24 10.26,9.96 9.87,9.36 9.16,9.55 9.62,8.98" fill="#FFDE00"/></svg></i><i class="fl mx"></i></span></p>
+      <h1 class="hl">Học nói bằng cách <em>thực sự nói.</em><span class="soft">Không chỉ học lý thuyết.</span></h1>
+      <p class="lead">Khi ai cũng dùng AI để học ngoại ngữ, thì chỉ những người có lộ trình rõ ràng, biết mình cần làm gì ở từng level, mới đi nhanh hơn trên hành trình chinh phục ngôn ngữ mình chọn.</p>
+      <p class="lead"><strong style="color:var(--ink);font-weight:600">Lingo 3</strong> là bộ tài liệu tự học tiếng Anh, tiếng Trung, tiếng Tây Ban Nha (mỗi ngôn ngữ một bộ riêng), kèm cách theo dõi tiến độ từng bước để bạn luôn biết mình đang ở đâu trên lộ trình đó.</p>
+      <div class="cta"><a class="btn" href="#bo">Chọn bộ của bạn →</a><small>Nhận tài liệu qua Google Drive sau khi thanh toán</small></div>
+      <p class="note" id="note" hidden></p>
+    </div>
+    <div class="stack" aria-label="Bìa bộ tự học Lingo 3">
+      <div class="sheet s3"></div>
+      <div class="sheet s2"></div>
+      <div class="sheet s1">
+        <div class="mono top">Bộ tự học · 2026</div>
+        <div class="ctitle">Lingo <em>3</em></div>
+        <div class="rule"></div>
+        <p class="cquote">Anh · Trung · Tây Ban Nha<br>Tự học để giao tiếp thực tế.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="kicker">Sự thật về tự học ngoại ngữ</p>
+    <div class="rows">
+      <div class="row"><div class="lab"><span class="num">Tự học một mình</span></div><div><h3>Thiếu người đồng hành, không biết hỏi ai</h3><p>Không chắc phát âm của mình đã đúng chưa, không biết mình có tiến bộ hay không. Không có ai để hỏi, việc học dễ bị gián đoạn rồi bỏ dở.</p></div></div>
+      <div class="row"><div class="lab"><span class="num">Học 1-1</span></div><div><h3>Hiệu quả, nhưng không phải ai cũng theo được</h3><p>Học cùng giáo viên là cách rất hiệu quả: được sửa lỗi trực tiếp và tiến bộ nhanh. Tuy nhiên, mức chi phí và lịch học cố định không phải lúc nào cũng phù hợp với người đang đi làm hoặc đi học.</p></div></div>
+      <div class="row"><div class="lab"><span class="num">Hỏi AI</span></div><div><h3>Thiếu định hướng, câu trả lời chung chung</h3><p>AI trả lời nhanh nhưng không biết trình độ hiện tại của bạn, nên đưa ra rất nhiều hướng đi khác nhau. Hỏi xong, bạn vẫn chưa biết nên bắt đầu sửa từ đâu.</p></div></div>
+    </div>
+    <p class="big">Bạn không thiếu nỗ lực, cũng không thiếu tài liệu.<br>Điều bạn cần là <span class="mark">một lộ trình có người dẫn dắt</span>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Lingo 3</p>
+    <h2>Một bộ, giải quyết <em>cả ba</em></h2>
+    <div class="rows">
+      <div class="row"><div class="lab"><span class="num n">01</span></div><div><h3>Có lộ trình rõ ràng</h3><p>Nội dung từng cấp độ và thứ tự học được sắp xếp sẵn. Bạn luôn biết mình đang ở đâu và cần học gì tiếp theo.</p></div></div>
+      <div class="row"><div class="lab"><span class="num n">02</span></div><div><h3>Có người giải đáp</h3><p>Khi gặp khó khăn, bạn có thể nhắn trực tiếp cho tôi. Tôi tư vấn theo đúng tình huống của bạn, không trả lời chung chung.</p></div></div>
+      <div class="row"><div class="lab"><span class="num n">03</span></div><div><h3>Trả một lần, dùng lâu dài</h3><p>299.000đ cho cả bộ, thanh toán một lần, không phát sinh phí hằng tháng, thay cho học phí tính theo từng buổi.</p></div></div>
+    </div>
+    <ul class="perks">
+      <li><b>Chủ động thời gian:</b> không có lịch cố định, bạn học vào thời điểm phù hợp với mình</li>
+      <li><b>Cập nhật miễn phí:</b> khi có nội dung mới, bạn nhận qua Google Drive mà không cần mua lại</li>
+    </ul>
+  </div>
+</section>
+
+<section class="for">
+  <div class="wrap narrow">
+    <p class="kicker">Bộ tài liệu này dành cho ai?</p>
+    <h2>Bạn đang ở <em>đúng chỗ</em> nếu...</h2>
+    <ul class="fit">
+      <li>Bạn đang tự học ngoại ngữ nhưng chưa biết mình nên học gì tiếp theo</li>
+      <li>Bạn đã dùng AI để học nhưng kiến thức còn rời rạc, thiếu lộ trình</li>
+      <li>Bạn muốn học theo thời gian của mình, không phụ thuộc vào lịch lớp</li>
+      <li>Bạn cần một người để hỏi khi gặp khó khăn, thay vì tự tìm câu trả lời</li>
+      <li>Bạn muốn biết rõ mình đã tiến bộ đến đâu sau từng bước học</li>
+    </ul>
+  </div>
+</section>
+
+<section id="bo" class="alt">
+  <div class="wrap">
+    <p class="kicker">Chọn bộ</p>
+    <h2>Ba ngôn ngữ, <em>một cách học.</em></h2>
+    <p class="lead">Mỗi bộ gồm ngữ pháp, từ vựng, phát âm và hướng dẫn chi tiết cách luyện nghe, nói, đọc, viết.</p>
+    <div class="prods">
+      <article class="prod">
+        <div class="flag">EN</div>
+        <h3>Bộ tự học Tiếng Anh</h3>
+        <ul><li>Lộ trình từ A1 đến C1</li><li>Phát âm Anh–Mỹ</li><li>Chủ đề giao tiếp đời sống và công việc</li></ul>
+        <div class="price">299.000đ <small>/ bộ</small></div>
+        <button class="btn" data-lang="anh">Mua bộ Tiếng Anh</button>
+      </article>
+      <article class="prod">
+        <div class="flag">中文</div>
+        <h3>Bộ tự học Tiếng Trung</h3>
+        <ul><li>Lộ trình theo HSK</li><li>Pinyin, bộ thủ và chữ Hán</li><li>Cụm từ giao tiếp thông dụng</li></ul>
+        <div class="price">299.000đ <small>/ bộ</small></div>
+        <button class="btn" data-lang="trung">Mua bộ Tiếng Trung</button>
+      </article>
+      <article class="prod">
+        <div class="flag">ES</div>
+        <h3>Bộ tự học Tiếng Tây Ban Nha</h3>
+        <ul><li>Lộ trình từ A1 đến C1</li><li>Phát âm chuẩn ngay từ đầu</li><li>Chủ đề giao tiếp thông dụng</li></ul>
+        <div class="price">299.000đ <small>/ bộ</small></div>
+        <button class="btn" data-lang="tbn">Mua bộ Tây Ban Nha</button>
+      </article>
+    </div>
+    <div class="box sample" id="sample" hidden>
+      <div><h3>Xem thử trước khi mua</h3><p>Tôi cung cấp sẵn một phần miễn phí để bạn tham khảo cách trình bày trước khi quyết định.</p></div>
+      <a class="btn ghost" data-cfg-href="sample" href="#">Xem bản dùng thử</a>
+    </div>
+  </div>
+</section>
+
+<section id="mua">
+  <div class="wrap narrow">
+    <p class="kicker">Hướng dẫn mua</p>
+    <h2>3 bước để <em>nhận bộ</em></h2>
+    <div class="pick" role="radiogroup" aria-label="Bộ bạn muốn mua">
+      <label><input type="radio" name="lang" value="anh" checked><span>Tiếng Anh</span></label>
+      <label><input type="radio" name="lang" value="trung"><span>Tiếng Trung</span></label>
+      <label><input type="radio" name="lang" value="tbn"><span>Tiếng Tây Ban Nha</span></label>
+    </div>
+    <ol class="steps">
+      <li><strong>Chuyển khoản 299.000đ</strong> theo thông tin trong khung bên dưới, ghi đúng nội dung chuyển khoản như trong khung.</li>
+      <li><strong>Tải ảnh chụp chuyển khoản lên <a data-cfg-href="form" href="#">form này</a></strong>, kèm địa chỉ Gmail của bạn. Vui lòng ghi chính xác, vì tài liệu sẽ được chia sẻ qua Gmail này.</li>
+      <li><strong>Nhận tài liệu qua Google Drive trong vòng 24 giờ</strong> sau khi tôi xác nhận chuyển khoản.</li>
+    </ol>
+    <div class="bank">
+      <dl>
+        <dt>Ngân hàng</dt><dd data-cfg="bank"></dd>
+        <dt>Số tài khoản</dt><dd data-cfg="acc"></dd>
+        <dt>Chủ tài khoản</dt><dd data-cfg="holder"></dd>
+        <dt>Số tiền</dt><dd>299.000đ</dd>
+        <dt>Nội dung</dt><dd id="memo"></dd>
+      </dl>
+      <button class="btn copy" id="copy" type="button">Sao chép nội dung</button>
+    </div>
+    <p>Nếu bạn muốn mua nhiều bộ, vui lòng chuyển khoản riêng cho từng bộ và ghi đúng tên bộ trong nội dung để thuận tiện đối chiếu.</p>
+  </div>
+</section>
+
+<section class="alt about">
+  <div class="wrap narrow">
+    <p class="kicker">Về người tạo ra bộ này</p>
+    <p>Lingo 3 được tạo ra bởi 1 người cũng đã tự học (như việc bạn sắp làm): từng làm việc cho một công ty Mỹ gần 3 năm, rồi chuyển sang làm remote và tự kinh doanh.</p>
+    <p>Trong thời gian rảnh, Alicia nâng cao tiếng Anh, học thêm tiếng Trung và tiếng Tây Ban Nha, đến nay đã <strong>gần 5 năm</strong>. Sau ngần ấy thời gian, chị nhận ra cả ba ngôn ngữ có chung một phương pháp học hiệu quả, và hệ thống lại thành Lingo 3.</p>
+    <p class="bold">Vì bạn biết đấy, khi đã biết học cái gì, theo thứ tự nào, bạn không cần học nhiều hơn, càng không cần giỏi sẵn để bắt đầu. Cho dù bạn học tiếng Anh, tiếng Trung hay tiếng Tây Ban Nha.</p>
+    <p><a class="ig" data-cfg-href="ig" href="#" target="_blank" rel="noopener">@aliciabui0102 trên Instagram →</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <p class="kicker">Hỏi nhanh</p>
+    <h2>Câu hỏi <em>thường gặp</em></h2>
+    <details><summary>Tôi chưa có nền tảng thì có học được không?</summary><p>Được. Bộ tài liệu có lộ trình từ cấp độ đầu tiên, bạn chỉ cần bắt đầu từ đầu và học theo thứ tự.</p></details>
+    <details><summary>Tôi đã dùng AI rồi, bộ này khác gì?</summary><p>AI hữu ích khi bạn biết cần hỏi điều gì. Bộ này cung cấp lộ trình tổng thể để bạn xác định mình đang ở đâu và đặt câu hỏi đúng trọng tâm.</p></details>
+    <details><summary>Khi gặp khó khăn, tôi hỏi bằng cách nào?</summary><p>Bạn có thể nhắn tin qua Instagram, hoặc trả lời trực tiếp email tôi dùng để gửi tài liệu.</p></details>
+    <details><summary>Học bao lâu thì giao tiếp được?</summary><p>Tôi không cam kết một mốc thời gian cụ thể, vì kết quả phụ thuộc vào mức độ luyện tập mỗi ngày của bạn. Bộ này cung cấp đúng lộ trình, còn tốc độ tiến bộ phụ thuộc vào sự kiên trì của bạn.</p></details>
+  </div>
+</section>
+
+<section class="alt final">
+  <div class="wrap narrow">
+    <p class="kicker">Bắt đầu ngay hôm nay</p>
+    <h2>Bạn không cần học nhiều hơn.<br>Bạn cần học <em>đúng thứ.</em></h2>
+    <p class="lead">Khả năng giao tiếp đến từ việc biết học nội dung nào, theo thứ tự nào và vận dụng ra sao, chứ không phải từ số lượng từ vựng.</p>
+    <a class="btn" href="#bo">Chọn bộ của bạn</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><a data-cfg-href="ig" href="#">@aliciabui0102</a> · Lingo 3</p>
+    <p>© 2026 aliciabui0102 · All rights reserved</p>
+  </div>
+</footer>
+
+<script>
+/* ====== ĐIỀN THÔNG TIN CỦA BẠN Ở ĐÂY ====== */
+var CFG = {
+  ig:     "https://instagram.com/aliciabui0102",
+  form:   "https://docs.google.com/forms/d/17Gy0VgCYc38YFPWtqHGyt4Vz0Ub-kD5Prz9RxF8q3Mg/viewform",
+  bank:   "TÊN NGÂN HÀNG",
+  acc:    "SỐ TÀI KHOẢN",
+  holder: "TÊN CHỦ TÀI KHOẢN",
+  deadline:   "",  /* hạn ưu đãi, ví dụ "2026-12-05T23:59:00+07:00". Để trống thì thanh đếm ngược tự ẩn */
+  priceAfter: "",  /* giá sau khi hết ưu đãi, ví dụ "399.000đ". Chỉ điền nếu bạn thật sự tăng giá */
+  note:       "",  /* dòng lưu ý dưới nút, ví dụ "Chỉ nhận tư vấn cá nhân cho 30 bạn đầu tiên". Chỉ điền nếu đúng sự thật */
+  sample: ""   /* link bản dùng thử miễn phí (Drive/PDF). Để trống thì mục này tự ẩn */
+};
+/* ========================================== */
+document.querySelectorAll("[data-cfg]").forEach(function(e){e.textContent=CFG[e.dataset.cfg]});
+document.querySelectorAll("[data-cfg-href]").forEach(function(a){
+  a.href = CFG[a.dataset.cfgHref];
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+var memo=document.getElementById("memo");
+var NAMES={anh:"tieng anh",trung:"tieng trung",tbn:"tieng tay ban nha"};
+function setMemo(){
+  var v=document.querySelector('input[name="lang"]:checked').value;
+  memo.textContent="[HỌ TÊN KHÔNG DẤU] "+NAMES[v];
+}
+document.querySelectorAll('input[name="lang"]').forEach(function(r){r.addEventListener("change",setMemo)});
+document.querySelectorAll("[data-lang]").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelector('input[value="'+b.dataset.lang+'"]').checked=true;
+    setMemo();
+    document.getElementById("mua").scrollIntoView();
+  });
+});
+document.getElementById("copy").addEventListener("click",function(){
+  var btn=this,t=memo.textContent;
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){btn.textContent="Đã sao chép"}).catch(function(){btn.textContent="Hãy chọn và sao chép thủ công"});
+  setTimeout(function(){btn.textContent="Sao chép nội dung"},2000);
+});
+if(CFG.sample) document.getElementById("sample").hidden=false;
+if(CFG.note){var nt=document.getElementById("note");nt.textContent=CFG.note;nt.hidden=false}
+(function(){
+  var end=Date.parse(CFG.deadline||"");
+  if(!end||end<=Date.now())return;
+  var box=document.getElementById("promo"),cd=document.getElementById("cd");
+  if(CFG.priceAfter)document.getElementById("after").textContent=" (sau đó "+CFG.priceAfter+")";
+  function pad(n){return n<10?"0"+n:""+n}
+  function tick(){
+    var t=end-Date.now();
+    if(t<=0){box.hidden=true;return}
+    var d=Math.floor(t/864e5),h=Math.floor(t%864e5/36e5),m=Math.floor(t%36e5/6e4),sc=Math.floor(t%6e4/1e3);
+    cd.textContent=(d?d+" ngày ":"")+pad(h)+":"+pad(m)+":"+pad(sc);
+    setTimeout(tick,1000);
+  }
+  box.hidden=false;tick();
+})();
+setMemo();
+</script>
+</body>
+</html>
