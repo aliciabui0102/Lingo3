@@ -64,7 +64,7 @@ section{padding:64px 0}
 .fl.mx::before{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#8C6B2F}
 h1.hl{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:900;line-height:1.1;letter-spacing:-.015em;font-size:clamp(2.2rem,7vw,3.5rem);margin-bottom:.45em}
 .hl em{display:block;font-style:italic;font-weight:700;color:var(--teal)}
-.hl .soft{display:block;font-style:italic;font-weight:400;color:#76827F;font-size:.8em;margin-top:.2em}
+.hl .soft{display:block;font-style:italic;font-weight:400;color:#76827F;font-size:.66em;margin-top:.2em}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:32px}
 .cta small{font-style:italic;color:var(--muted)}
 
@@ -115,6 +115,7 @@ h1.hl{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight
 .price small{font-family:"DM Sans",sans-serif;font-size:.9rem;font-weight:400;color:var(--muted)}
 .prod .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;text-align:center}
 .box{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px}
+.pricenote{margin:22px 0 0;text-align:center;font-style:italic;color:var(--muted)}
 .sample{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
 .sample[hidden]{display:none}
 .sample h3,.sample p{margin:0}
@@ -164,10 +165,10 @@ footer p{margin:0 0 .3em}
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="brand">Lingo 3 <span class="flags" aria-hidden="true"><i class="fl us"></i><i class="fl cn"><svg viewBox="0 0 30 20" width="100%" height="100%" preserveAspectRatio="none"><rect width="30" height="20" fill="#DE2910"/><polygon points="5.00,2.00 5.67,4.07 7.85,4.07 6.09,5.35 6.76,7.43 5.00,6.15 3.24,7.43 3.91,5.35 2.15,4.07 4.33,4.07" fill="#FFDE00"/><polygon points="9.14,2.51 9.62,1.97 9.25,1.34 9.91,1.63 10.39,1.08 10.33,1.80 11.00,2.09 10.29,2.25 10.22,2.97 9.85,2.35" fill="#FFDE00"/><polygon points="11.01,4.14 11.66,3.82 11.56,3.10 12.07,3.62 12.72,3.30 12.38,3.95 12.88,4.47 12.17,4.34 11.83,4.99 11.73,4.27" fill="#FFDE00"/><polygon points="11.04,6.73 11.76,6.70 11.96,6.00 12.21,6.68 12.94,6.66 12.37,7.10 12.62,7.79 12.01,7.38 11.44,7.83 11.64,7.13" fill="#FFDE00"/><polygon points="9.22,8.38 9.90,8.63 10.35,8.06 10.32,8.79 11.00,9.05 10.30,9.24 10.26,9.96 9.87,9.36 9.16,9.55 9.62,8.98" fill="#FFDE00"/></svg></i><i class="fl mx"></i></span></p>
+      <p class="brand">Lingo&nbsp;3 <span class="flags" aria-hidden="true"><i class="fl us"></i><i class="fl cn"><svg viewBox="0 0 30 20" width="100%" height="100%" preserveAspectRatio="none"><rect width="30" height="20" fill="#DE2910"/><polygon points="5.00,2.00 5.67,4.07 7.85,4.07 6.09,5.35 6.76,7.43 5.00,6.15 3.24,7.43 3.91,5.35 2.15,4.07 4.33,4.07" fill="#FFDE00"/><polygon points="9.14,2.51 9.62,1.97 9.25,1.34 9.91,1.63 10.39,1.08 10.33,1.80 11.00,2.09 10.29,2.25 10.22,2.97 9.85,2.35" fill="#FFDE00"/><polygon points="11.01,4.14 11.66,3.82 11.56,3.10 12.07,3.62 12.72,3.30 12.38,3.95 12.88,4.47 12.17,4.34 11.83,4.99 11.73,4.27" fill="#FFDE00"/><polygon points="11.04,6.73 11.76,6.70 11.96,6.00 12.21,6.68 12.94,6.66 12.37,7.10 12.62,7.79 12.01,7.38 11.44,7.83 11.64,7.13" fill="#FFDE00"/><polygon points="9.22,8.38 9.90,8.63 10.35,8.06 10.32,8.79 11.00,9.05 10.30,9.24 10.26,9.96 9.87,9.36 9.16,9.55 9.62,8.98" fill="#FFDE00"/></svg></i><i class="fl mx"></i></span></p>
       <h1 class="hl">Học nói bằng cách <em>thực sự nói.</em><span class="soft">Không chỉ học lý thuyết.</span></h1>
-      <p class="lead">Khi ai cũng dùng AI để học ngoại ngữ, thì chỉ những người có lộ trình rõ ràng, biết mình cần làm gì ở từng level, mới đi nhanh hơn trên hành trình chinh phục ngôn ngữ mình chọn.</p>
-      <p class="lead"><strong style="color:var(--ink);font-weight:600">Lingo 3</strong> là bộ tài liệu tự học tiếng Anh, tiếng Trung, tiếng Tây Ban Nha (mỗi ngôn ngữ một bộ riêng), kèm cách theo dõi tiến độ từng bước để bạn luôn biết mình đang ở đâu trên lộ trình đó.</p>
+      <p class="lead">Khi ai ai cũng dùng AI để học ngoại ngữ, thì chỉ những người có lộ trình rõ ràng, biết mình cần làm gì ở từng level, mới đi nhanh hơn trên hành trình chinh phục ngôn ngữ mình chọn.</p>
+      <p class="lead"><strong style="color:var(--ink);font-weight:600">Lingo&nbsp;3</strong> là bộ tài liệu tự học tiếng Anh, tiếng Trung, tiếng Tây Ban Nha (mỗi ngôn ngữ một bộ riêng), kèm phương pháp học và cách theo dõi tiến độ, để bạn luôn biết mình đang ở đâu trên lộ trình đó.</p>
       <div class="cta"><a class="btn" href="#bo">Chọn bộ của bạn →</a><small>Nhận tài liệu qua Google Drive sau khi thanh toán</small></div>
       <p class="note" id="note" hidden></p>
     </div>
@@ -188,9 +189,9 @@ footer p{margin:0 0 .3em}
   <div class="wrap">
     <p class="kicker">Sự thật về tự học ngoại ngữ</p>
     <div class="rows">
-      <div class="row"><div class="lab"><span class="num">Tự học một mình</span></div><div><h3>Thiếu người đồng hành, không biết hỏi ai</h3><p>Không chắc phát âm của mình đã đúng chưa, không biết mình có tiến bộ hay không. Không có ai để hỏi, việc học dễ bị gián đoạn rồi bỏ dở.</p></div></div>
-      <div class="row"><div class="lab"><span class="num">Học 1-1</span></div><div><h3>Hiệu quả, nhưng không phải ai cũng theo được</h3><p>Học cùng giáo viên là cách rất hiệu quả: được sửa lỗi trực tiếp và tiến bộ nhanh. Tuy nhiên, mức chi phí và lịch học cố định không phải lúc nào cũng phù hợp với người đang đi làm hoặc đi học.</p></div></div>
-      <div class="row"><div class="lab"><span class="num">Hỏi AI</span></div><div><h3>Thiếu định hướng, câu trả lời chung chung</h3><p>AI trả lời nhanh nhưng không biết trình độ hiện tại của bạn, nên đưa ra rất nhiều hướng đi khác nhau. Hỏi xong, bạn vẫn chưa biết nên bắt đầu sửa từ đâu.</p></div></div>
+      <div class="row"><div class="lab"><span class="num">Tự học một mình</span></div><div><h3>Thiếu người đồng hành, không biết hỏi ai</h3><p>Không chắc phát âm của mình đã đúng chưa, không biết mình có tiến bộ hay không.<br>Không có ai để hỏi, việc học dễ bị gián đoạn rồi bỏ dở.</p></div></div>
+      <div class="row"><div class="lab"><span class="num">Học 1-1</span></div><div><h3>Hiệu quả, nhưng không phải ai cũng theo được</h3><p>Học cùng giáo viên là cách rất hiệu quả: được sửa lỗi trực tiếp và tiến bộ nhanh.<br>Tuy nhiên, mức chi phí và lịch học cố định không phải lúc nào cũng phù hợp với người đang đi làm hoặc đi học.</p></div></div>
+      <div class="row"><div class="lab"><span class="num">Hỏi AI</span></div><div><h3>Thiếu định hướng, câu trả lời chung chung</h3><p>AI trả lời nhanh nhưng không biết trình độ hiện tại của bạn, nên đưa ra rất nhiều hướng đi khác nhau.<br>Hỏi xong, bạn vẫn chưa biết nên bắt đầu sửa từ đâu.</p></div></div>
     </div>
     <p class="big">Bạn không thiếu nỗ lực, cũng không thiếu tài liệu.<br>Điều bạn cần là <span class="mark">một lộ trình có người dẫn dắt</span>.</p>
   </div>
@@ -198,12 +199,12 @@ footer p{margin:0 0 .3em}
 
 <section>
   <div class="wrap">
-    <p class="kicker">Lingo 3</p>
+    <p class="kicker">Lingo&nbsp;3</p>
     <h2>Một bộ, giải quyết <em>cả ba</em></h2>
     <div class="rows">
-      <div class="row"><div class="lab"><span class="num n">01</span></div><div><h3>Có lộ trình rõ ràng</h3><p>Nội dung từng cấp độ và thứ tự học được sắp xếp sẵn. Bạn luôn biết mình đang ở đâu và cần học gì tiếp theo.</p></div></div>
-      <div class="row"><div class="lab"><span class="num n">02</span></div><div><h3>Có người giải đáp</h3><p>Khi gặp khó khăn, bạn có thể nhắn trực tiếp cho tôi. Tôi tư vấn theo đúng tình huống của bạn, không trả lời chung chung.</p></div></div>
-      <div class="row"><div class="lab"><span class="num n">03</span></div><div><h3>Trả một lần, dùng lâu dài</h3><p>299.000đ cho cả bộ, thanh toán một lần, không phát sinh phí hằng tháng, thay cho học phí tính theo từng buổi.</p></div></div>
+      <div class="row"><div class="lab"><span class="num n">01</span></div><div><h3>Có lộ trình rõ ràng</h3><p>Nội dung học được sắp xếp theo từng cấp độ, kèm phương pháp học. Bạn luôn biết mình đang ở đâu và cần học gì tiếp theo.</p></div></div>
+      <div class="row"><div class="lab"><span class="num n">02</span></div><div><h3>Có người giải đáp</h3><p>Bạn không phải tự xoay xở một mình. Có thắc mắc, chỉ cần gửi email, bạn sẽ được giải đáp theo đúng trình độ và tình huống của mình.</p></div></div>
+      <div class="row"><div class="lab"><span class="num n">03</span></div><div><h3>Trả một lần, dùng lâu dài</h3><p>299.000đ cho mỗi bộ, tương ứng một ngôn ngữ. Bạn chỉ thanh toán một lần, không phát sinh phí hằng tháng hay học phí theo từng buổi.</p></div></div>
     </div>
     <ul class="perks">
       <li><b>Chủ động thời gian:</b> không có lịch cố định, bạn học vào thời điểm phù hợp với mình</li>
@@ -228,34 +229,35 @@ footer p{margin:0 0 .3em}
 
 <section id="bo" class="alt">
   <div class="wrap">
-    <p class="kicker">Chọn bộ</p>
+    <p class="kicker">Đầu tư</p>
     <h2>Ba ngôn ngữ, <em>một cách học.</em></h2>
-    <p class="lead">Mỗi bộ gồm ngữ pháp, từ vựng, phát âm và hướng dẫn chi tiết cách luyện nghe, nói, đọc, viết.</p>
+    <p class="lead">Mỗi bộ gồm ngữ pháp, từ vựng, phát âm và hướng dẫn chi tiết cách luyện nghe, nói, đọc, viết. Bằng vài cốc trà sữa, nhưng dùng được mãi.</p>
     <div class="prods">
       <article class="prod">
         <div class="flag">EN</div>
         <h3>Bộ tự học Tiếng Anh</h3>
         <ul><li>Lộ trình từ A1 đến C1</li><li>Phát âm Anh–Mỹ</li><li>Chủ đề giao tiếp đời sống và công việc</li></ul>
         <div class="price">299.000đ <small>/ bộ</small></div>
-        <button class="btn" data-lang="anh">Mua bộ Tiếng Anh</button>
+        <button class="btn" data-lang="anh">Mua bộ Tiếng Anh →</button>
       </article>
       <article class="prod">
         <div class="flag">中文</div>
         <h3>Bộ tự học Tiếng Trung</h3>
         <ul><li>Lộ trình theo HSK</li><li>Pinyin, bộ thủ và chữ Hán</li><li>Cụm từ giao tiếp thông dụng</li></ul>
         <div class="price">299.000đ <small>/ bộ</small></div>
-        <button class="btn" data-lang="trung">Mua bộ Tiếng Trung</button>
+        <button class="btn" data-lang="trung">Mua bộ Tiếng Trung →</button>
       </article>
       <article class="prod">
         <div class="flag">ES</div>
         <h3>Bộ tự học Tiếng Tây Ban Nha</h3>
-        <ul><li>Lộ trình từ A1 đến C1</li><li>Phát âm chuẩn ngay từ đầu</li><li>Chủ đề giao tiếp thông dụng</li></ul>
+        <ul><li>Lộ trình từ A1 đến C1</li><li>Hướng dẫn phát âm từ cơ bản</li><li>Chủ đề giao tiếp thông dụng</li></ul>
         <div class="price">299.000đ <small>/ bộ</small></div>
-        <button class="btn" data-lang="tbn">Mua bộ Tây Ban Nha</button>
+        <button class="btn" data-lang="tbn">Mua bộ Tây Ban Nha →</button>
       </article>
     </div>
+    <p class="pricenote">Nhận link Google Drive ngay sau khi thanh toán.</p>
     <div class="box sample" id="sample" hidden>
-      <div><h3>Xem thử trước khi mua</h3><p>Tôi cung cấp sẵn một phần miễn phí để bạn tham khảo cách trình bày trước khi quyết định.</p></div>
+      <div><h3>Xem thử trước khi mua</h3><p>Mình để sẵn một phần miễn phí để bạn tham khảo cách trình bày trước khi quyết định.</p></div>
       <a class="btn ghost" data-cfg-href="sample" href="#">Xem bản dùng thử</a>
     </div>
   </div>
@@ -264,37 +266,22 @@ footer p{margin:0 0 .3em}
 <section id="mua">
   <div class="wrap narrow">
     <p class="kicker">Hướng dẫn mua</p>
-    <h2>3 bước để <em>nhận bộ</em></h2>
-    <div class="pick" role="radiogroup" aria-label="Bộ bạn muốn mua">
-      <label><input type="radio" name="lang" value="anh" checked><span>Tiếng Anh</span></label>
-      <label><input type="radio" name="lang" value="trung"><span>Tiếng Trung</span></label>
-      <label><input type="radio" name="lang" value="tbn"><span>Tiếng Tây Ban Nha</span></label>
-    </div>
+    <h2>2 bước để <em>nhận bộ</em></h2>
     <ol class="steps">
-      <li><strong>Chuyển khoản 299.000đ</strong> theo thông tin trong khung bên dưới, ghi đúng nội dung chuyển khoản như trong khung.</li>
-      <li><strong>Tải ảnh chụp chuyển khoản lên <a data-cfg-href="form" href="#">form này</a></strong>, kèm địa chỉ Gmail của bạn. Vui lòng ghi chính xác, vì tài liệu sẽ được chia sẻ qua Gmail này.</li>
-      <li><strong>Nhận tài liệu qua Google Drive trong vòng 24 giờ</strong> sau khi tôi xác nhận chuyển khoản.</li>
+      <li><strong>Mở <a data-cfg-href="form" href="#">form mua hàng</a> và chuyển khoản theo hướng dẫn trong form.</strong> Thông tin ngân hàng và nội dung chuyển khoản đều có sẵn tại đó.</li>
+      <li><strong>Nhận tài liệu qua Google Drive trong vòng 24 giờ</strong> sau khi mình xác nhận chuyển khoản.</li>
     </ol>
-    <div class="bank">
-      <dl>
-        <dt>Ngân hàng</dt><dd data-cfg="bank"></dd>
-        <dt>Số tài khoản</dt><dd data-cfg="acc"></dd>
-        <dt>Chủ tài khoản</dt><dd data-cfg="holder"></dd>
-        <dt>Số tiền</dt><dd>299.000đ</dd>
-        <dt>Nội dung</dt><dd id="memo"></dd>
-      </dl>
-      <button class="btn copy" id="copy" type="button">Sao chép nội dung</button>
-    </div>
-    <p>Nếu bạn muốn mua nhiều bộ, vui lòng chuyển khoản riêng cho từng bộ và ghi đúng tên bộ trong nội dung để thuận tiện đối chiếu.</p>
+    <p class="cta"><a class="btn" data-cfg-href="form" href="#">Mở form để mua →</a></p>
+    <p>Muốn mua nhiều bộ, bạn gửi form riêng cho từng bộ và ghi rõ tên bộ trong nội dung chuyển khoản.</p>
   </div>
 </section>
 
 <section class="alt about">
   <div class="wrap narrow">
     <p class="kicker">Về người tạo ra bộ này</p>
-    <p>Lingo 3 được tạo ra bởi 1 người cũng đã tự học (như việc bạn sắp làm): từng làm việc cho một công ty Mỹ gần 3 năm, rồi chuyển sang làm remote và tự kinh doanh.</p>
-    <p>Trong thời gian rảnh, Alicia nâng cao tiếng Anh, học thêm tiếng Trung và tiếng Tây Ban Nha, đến nay đã <strong>gần 5 năm</strong>. Sau ngần ấy thời gian, chị nhận ra cả ba ngôn ngữ có chung một phương pháp học hiệu quả, và hệ thống lại thành Lingo 3.</p>
-    <p class="bold">Vì bạn biết đấy, khi đã biết học cái gì, theo thứ tự nào, bạn không cần học nhiều hơn, càng không cần giỏi sẵn để bắt đầu. Cho dù bạn học tiếng Anh, tiếng Trung hay tiếng Tây Ban Nha.</p>
+    <p>Lingo&nbsp;3 được tạo ra bởi Alicia Bui, một người cũng đã tự học tiếng Anh và từng làm việc cho một công ty Mỹ gần 3 năm, rồi chuyển sang làm remote và tự kinh doanh.</p>
+    <p>Trong thời gian rảnh, Alicia nâng cao tiếng Anh, học thêm tiếng Trung và tiếng Tây Ban Nha, đến nay đã <strong>gần 5 năm</strong>. Sau ngần ấy thời gian, chị nhận ra cả ba ngôn ngữ có chung một phương pháp học hiệu quả, và hệ thống lại thành Lingo&nbsp;3.</p>
+    <p class="bold">Vì bạn biết đấy, khi đã biết học cái gì, theo thứ tự nào, bạn không cần học nhiều hơn. Và quan trọng hơn là, bạn không cần giỏi sẵn để bắt đầu.</p>
     <p><a class="ig" data-cfg-href="ig" href="#" target="_blank" rel="noopener">@aliciabui0102 trên Instagram →</a></p>
   </div>
 </section>
@@ -303,10 +290,10 @@ footer p{margin:0 0 .3em}
   <div class="wrap narrow">
     <p class="kicker">Hỏi nhanh</p>
     <h2>Câu hỏi <em>thường gặp</em></h2>
-    <details><summary>Tôi chưa có nền tảng thì có học được không?</summary><p>Được. Bộ tài liệu có lộ trình từ cấp độ đầu tiên, bạn chỉ cần bắt đầu từ đầu và học theo thứ tự.</p></details>
-    <details><summary>Tôi đã dùng AI rồi, bộ này khác gì?</summary><p>AI hữu ích khi bạn biết cần hỏi điều gì. Bộ này cung cấp lộ trình tổng thể để bạn xác định mình đang ở đâu và đặt câu hỏi đúng trọng tâm.</p></details>
-    <details><summary>Khi gặp khó khăn, tôi hỏi bằng cách nào?</summary><p>Bạn có thể nhắn tin qua Instagram, hoặc trả lời trực tiếp email tôi dùng để gửi tài liệu.</p></details>
-    <details><summary>Học bao lâu thì giao tiếp được?</summary><p>Tôi không cam kết một mốc thời gian cụ thể, vì kết quả phụ thuộc vào mức độ luyện tập mỗi ngày của bạn. Bộ này cung cấp đúng lộ trình, còn tốc độ tiến bộ phụ thuộc vào sự kiên trì của bạn.</p></details>
+    <details><summary>Mình chưa có nền tảng thì có học được không?</summary><p>Được. Bộ tài liệu có lộ trình từ cấp độ đầu tiên, bạn chỉ cần bắt đầu từ đầu và học theo thứ tự.</p></details>
+    <details><summary>Mình đã dùng AI rồi, bộ này khác gì?</summary><p>AI hữu ích khi bạn biết cần hỏi điều gì. Bộ này cung cấp lộ trình tổng thể để bạn xác định mình đang ở đâu và đặt câu hỏi đúng trọng tâm.</p></details>
+    <details><summary>Khi gặp khó khăn, mình hỏi bằng cách nào?</summary><p>Bạn có thể gửi câu hỏi qua Instagram hoặc phản hồi ngay tại email nhận tài liệu.</p></details>
+    <details><summary>Học bao lâu thì giao tiếp được?</summary><p>Mình không cam kết một mốc thời gian cụ thể, vì kết quả phụ thuộc vào mức độ luyện tập mỗi ngày của bạn. Bộ này cung cấp đúng lộ trình, còn tốc độ tiến bộ phụ thuộc vào sự kiên trì của bạn.</p></details>
   </div>
 </section>
 
@@ -321,7 +308,7 @@ footer p{margin:0 0 .3em}
 
 <footer>
   <div class="wrap">
-    <p><a data-cfg-href="ig" href="#">@aliciabui0102</a> · Lingo 3</p>
+    <p><a data-cfg-href="ig" href="#">@aliciabui0102</a> · Lingo&nbsp;3</p>
     <p>© 2026 aliciabui0102 · All rights reserved</p>
   </div>
 </footer>
@@ -330,10 +317,7 @@ footer p{margin:0 0 .3em}
 /* ====== ĐIỀN THÔNG TIN CỦA BẠN Ở ĐÂY ====== */
 var CFG = {
   ig:     "https://instagram.com/aliciabui0102",
-  form:   "https://docs.google.com/forms/d/17Gy0VgCYc38YFPWtqHGyt4Vz0Ub-kD5Prz9RxF8q3Mg/viewform",
-  bank:   "TÊN NGÂN HÀNG",
-  acc:    "SỐ TÀI KHOẢN",
-  holder: "TÊN CHỦ TÀI KHOẢN",
+  form:   "https://docs.google.com/forms/d/e/1FAIpQLSfJvF7ZeImg6hMO3XEeQQsnTdsekDfY0ODochu8sIABHlGLSg/viewform",
   deadline:   "",  /* hạn ưu đãi, ví dụ "2026-12-05T23:59:00+07:00". Để trống thì thanh đếm ngược tự ẩn */
   priceAfter: "",  /* giá sau khi hết ưu đãi, ví dụ "399.000đ". Chỉ điền nếu bạn thật sự tăng giá */
   note:       "",  /* dòng lưu ý dưới nút, ví dụ "Chỉ nhận tư vấn cá nhân cho 30 bạn đầu tiên". Chỉ điền nếu đúng sự thật */
@@ -346,24 +330,8 @@ document.querySelectorAll("[data-cfg-href]").forEach(function(a){
   a.target = "_blank";
   a.rel = "noopener";
 });
-var memo=document.getElementById("memo");
-var NAMES={anh:"tieng anh",trung:"tieng trung",tbn:"tieng tay ban nha"};
-function setMemo(){
-  var v=document.querySelector('input[name="lang"]:checked').value;
-  memo.textContent="[HỌ TÊN KHÔNG DẤU] "+NAMES[v];
-}
-document.querySelectorAll('input[name="lang"]').forEach(function(r){r.addEventListener("change",setMemo)});
 document.querySelectorAll("[data-lang]").forEach(function(b){
-  b.addEventListener("click",function(){
-    document.querySelector('input[value="'+b.dataset.lang+'"]').checked=true;
-    setMemo();
-    document.getElementById("mua").scrollIntoView();
-  });
-});
-document.getElementById("copy").addEventListener("click",function(){
-  var btn=this,t=memo.textContent;
-  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){btn.textContent="Đã sao chép"}).catch(function(){btn.textContent="Hãy chọn và sao chép thủ công"});
-  setTimeout(function(){btn.textContent="Sao chép nội dung"},2000);
+  b.addEventListener("click",function(){document.getElementById("mua").scrollIntoView()});
 });
 if(CFG.sample) document.getElementById("sample").hidden=false;
 if(CFG.note){var nt=document.getElementById("note");nt.textContent=CFG.note;nt.hidden=false}
@@ -382,7 +350,6 @@ if(CFG.note){var nt=document.getElementById("note");nt.textContent=CFG.note;nt.h
   }
   box.hidden=false;tick();
 })();
-setMemo();
 </script>
 </body>
 </html>
